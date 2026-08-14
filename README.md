@@ -1,0 +1,1 @@
+# درمنک کاپ\n\nنسخه اولیه ربات پیش‌بینی فوتبال خانوادگی برای Telegram و Render Free.\n\nBuild Command: `pip install -r requirements.txt`\n\nStart Command: `gunicorn bot:app`\n\nEnvironment Variable: `BOT_TOKEN` = توکن ربات\n
